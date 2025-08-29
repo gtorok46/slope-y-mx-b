@@ -2,7 +2,7 @@
 function randInt(min, max) {
     return Math.floor(Math.random() * (max - min + 1)) + min;
 }
-
+//hello
 // Generate a random point and a line y=mx+b
 function generateProblem() {
     // Random point with single digit coordinates
